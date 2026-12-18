@@ -3,7 +3,7 @@
 ![Power BI](https://custom-icon-badges.demolab.com/badge/Power%20BI-F1C912?logo=power-bi&logoColor=fff)
 
 ## 📌 Project Overview
-An end-to-end Business Intelligence solution built for **Ktima Metrics** across **Power BI Desktop** and **Power BI Service**, analyzing **$101.79bn** in revenue across **50,122 real estate transactions**. 
+An end-to-end Business Intelligence and data modeling solution built in **Power BI**. Starting from a raw, normalized **OLTP** real estate dataset (1M total records across operational tables), this project transforms and models the data via **Power Query** into an **OLAP Star Schema** semantic model to analyze 50,122 core property transactions.
 
 The solution separates executive monitoring from deep-dive exploration:
 1. **Multi-Page Interactive Report:** A 4-page analytical deep-dive (**Overview**, **Analytics**, **Operations**, and **Details**) enabling dynamic slicing, toggleable time intelligence, and granular detail page.
@@ -62,7 +62,7 @@ Pinned directly from the underlying report pages into a unified **Power BI Servi
 ---
 
 ## 🔢 Technical & DAX Highlights
-- **Semantic Model and DAX Optimization:** Built a `1:*` *Star-Schema* *Semantic Model* with fact and dimension tables, paired with optimized *DAX* calculated columns, tables, and measures for better performance.
+- **Semantic Model and DAX Optimization:** Built a one-to-many (`1:*`) *Star-Schema* Semantic Model with fact and dimension tables, paired with optimized *DAX* measures, calculated columns, and calculated tables for better performance.
 - **Dashboard vs. Report Architecture:** Leveraged Power BI Service pinboards for zero-latency executive consumption while maintaining rich cross-filtering and drill-through capabilities in the underlying `.pbix` report.
 - **Synced Slicers & Performance Optimization:** Global `Region`, `Category`, and `Date` slicers paired with **Apply All** and **Clear All** buttons to prevent unnecessary query firing.
 - **Custom Financial Calendar (`FY`):** Built custom fiscal year and quarter hierarchies (`Q1–Q4 FY 2023-24` through `FY 2025-26`) for accurate period-over-period comparisons.
